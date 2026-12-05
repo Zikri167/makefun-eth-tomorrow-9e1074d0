@@ -3,25 +3,28 @@ import os
 
 def build_entry():
     call = "ETH falls to $1,195 tomorrow, Sunday 6 December 2026."
-    positioning = (
-        "Near $1,290 after the $1,243 flush, dip buyers are long over 4-to-1 "
-        "on OKX and pay 11% APR funding on losing positions, making "
-        "bounces exit inventory, not conviction."
+    flush_rebuild = (
+        "Near $1,310 off the $1,243 low, 5 Dec saw ~$201m liquidations, "
+        "88% longs, open interest ~-10%; dip buyers then rebuilt "
+        ">4-to-1 long on OKX at 11% APR funding."
+    )
+    implication = (
+        "Forced sellers are not exhausted: flushed longs gave way to "
+        "trapped longs, so bounces are exit inventory."
     )
     liquidity = (
-        "Sunday removes the U.S. ETF bid after $70 million left on 4 December, "
-        "leaving a thin book against -$509 million taker CVD."
+        "Sunday has no U.S. ETF bid after ~$70m left 4 Dec; "
+        "thin book vs -$509m taker CVD."
     )
     cascade = (
-        "Slipping through $1,273-$1,280 liquidates the first long cluster; "
-        "bids pull, $1,243 breaks, and forced selling cascades into the "
-        "larger $1,169-$1,203 cluster."
+        "Through $1,273-$1,280 the rebuilt cluster liquidates, "
+        "bids pull, $1,243 breaks, cascading into $1,169-$1,203."
     )
     invalidation = (
-        "Wrong on an hourly close above $1,415 reclaiming the 4 December "
-        "breakdown shelf."
+        "Wrong only on an hourly close above $1,380, "
+        "a held reclaim breaking the cascade."
     )
-    parts = [call, positioning, liquidity, cascade, invalidation]
+    parts = [call, flush_rebuild, implication, liquidity, cascade, invalidation]
     return " ".join(parts)
 
 
