@@ -2,29 +2,28 @@ import os
 
 
 def build_entry():
-    call = "ETH falls to $1,195 tomorrow, Sunday 6 December 2026."
+    call = "ETH falls to $1195 Sunday 6 Dec 2026."
     flush_rebuild = (
-        "Near $1,310 off the $1,243 low, 5 Dec saw ~$201m liquidations, "
-        "88% longs, open interest ~-10%; dip buyers then rebuilt "
-        ">4-to-1 long on OKX at 11% APR funding."
-    )
-    implication = (
-        "Forced sellers are not exhausted: flushed longs gave way to "
-        "trapped longs, so bounces are exit inventory."
+        "~$1310 off $1243, 5 Dec flushed ~$201m, 88% long, "
+        "OI ~-10%; buyers rebuilt >4:1 long paying 11% APR funding; "
+        "bounces are exit inventory."
     )
     liquidity = (
-        "Sunday has no U.S. ETF bid after ~$70m left 4 Dec; "
+        "Sunday: no ETF bid after ~$70m left 4 Dec; "
         "thin book vs -$509m taker CVD."
     )
     cascade = (
-        "Through $1,273-$1,280 the rebuilt cluster liquidates, "
-        "bids pull, $1,243 breaks, cascading into $1,169-$1,203."
+        "Break $1273-1280: liquidations, bids pull, $1243 breaks "
+        "into ~$61m $1169-1203, largest ~$1200; clearing exhausts "
+        "forced selling into waiting spot bids—cascade dies at "
+        "$1195, center of mass."
     )
     invalidation = (
-        "Wrong only on an hourly close above $1,380, "
-        "a held reclaim breaking the cascade."
+        "Wrong only on 1H close >$1383, reclaiming 5 Dec midday "
+        "breakdown shelf ($1383.45 Hyperliquid/$1378.53 Binance "
+        "liquidations); dip-buyer defense breaks cascade."
     )
-    parts = [call, flush_rebuild, implication, liquidity, cascade, invalidation]
+    parts = [call, flush_rebuild, liquidity, cascade, invalidation]
     return " ".join(parts)
 
 
